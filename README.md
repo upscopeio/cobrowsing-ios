@@ -13,7 +13,7 @@
 Add the following to your `Package.swift`:
 ```swift
 dependencies: [
-    .package(url: "https://github.com/upscopeio/cobrowsing-ios.git", from: "2026.10.0"),
+    .package(url: "https://github.com/upscopeio/cobrowsing-ios.git", from: "2026.12.0"),
 ]
 ```
 
@@ -23,7 +23,7 @@ Or in Xcode: File > Add Package Dependencies > enter `https://github.com/upscope
 
 Add to your `Podfile`:
 ```ruby
-pod 'UpscopeSDK', '~> 2026.10.0'
+pod 'UpscopeSDK', '~> 2026.12.0'
 ```
 
 Then run `pod install`.
@@ -48,7 +48,7 @@ extension target.
 CocoaPods:
 ```ruby
 target 'MyBroadcastExtension' do
-  pod 'UpscopeSDK/BroadcastExtension', '~> 2026.10.0'
+  pod 'UpscopeSDK/BroadcastExtension', '~> 2026.12.0'
 end
 ```
 
@@ -97,6 +97,31 @@ Upscope.shared.callName = "John Doe"
 // Register delegate for events
 Upscope.shared.delegate = self
 ```
+
+## Privacy manifest
+
+Both frameworks ship a `PrivacyInfo.xcprivacy` at the framework root. The SDK does not track users and contacts no tracking domains.
+
+Required-reason APIs declared by `UpscopeSDK`:
+
+| API category | Reason | Use |
+|---|---|---|
+| User defaults | `CA92.1` | Remembers the server region the SDK connected to |
+| System boot time | `35F9.1` | Timestamps remote-input touches and spaces out retries |
+
+Data declared as collected by `UpscopeSDK`. Every entry is linked to the user, is not used for tracking, and is collected for app functionality:
+
+| Data type | What it is |
+|---|---|
+| Device ID | `identifierForVendor`, attached to the SDK's diagnostic logs |
+| Other diagnostic data | The SDK's diagnostic logs |
+| User ID | The `uniqueId` and `identities` your app passes to the SDK |
+| Name | The `callName` your app passes to the SDK |
+| Other user content | Screen frames shared during a session, stored only when session recording is enabled for your team |
+
+`UpscopeBroadcastExtension` declares no API access and no collected data.
+
+Reflect the collected data above in your app's App Store privacy details.
 
 ## Documentation
 

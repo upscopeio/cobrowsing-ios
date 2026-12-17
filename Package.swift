@@ -19,13 +19,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "UpscopeSDK",
-            url: "https://github.com/upscopeio/cobrowsing-ios/releases/download/v2026.10.0/UpscopeSDK-2026.10.0.xcframework.zip",
-            checksum: "3a311a8574a9f4bb3c31e9fb78ad197b77d89dcad544485e11bad8b7e8cf24ce"
+            url: "https://github.com/upscopeio/cobrowsing-ios/releases/download/v2026.12.0/UpscopeSDK-2026.12.0.xcframework.zip",
+            checksum: "804a7d3541294002d7d7957f220d8ddf2c0f91be76c4b5f10c8a21bcbb1d5d29"
         ),
         .binaryTarget(
             name: "UpscopeBroadcastExtension",
-            url: "https://github.com/upscopeio/cobrowsing-ios/releases/download/v2026.10.0/UpscopeBroadcastExtension-2026.10.0.xcframework.zip",
-            checksum: "bd6bd883e28ec442fb454e7e53f12ae417cff46037c43c02952ac1d5f28db871"
+            url: "https://github.com/upscopeio/cobrowsing-ios/releases/download/v2026.12.0/UpscopeBroadcastExtension-2026.12.0.xcframework.zip",
+            checksum: "47f98fbe62a9dd7fb64f18eb8b63a2a0335c84e1e4c23500910a93e3a732f70f"
         )
     ]
 )

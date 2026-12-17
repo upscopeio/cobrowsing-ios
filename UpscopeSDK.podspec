@@ -1,13 +1,13 @@
 Pod::Spec.new do |s|
   s.name            = "UpscopeSDK"
-  s.version         = "2026.10.0"
+  s.version         = "2026.12.0"
   s.summary         = "Upscope iOS cobrowsing SDK — live screen sharing for support teams."
   s.description     = <<-DESC
     Enable real-time cobrowsing in your iOS app. Agents can view the user's
     screen, draw annotations, and interact remotely — no user action required.
   DESC
 
-  s.homepage        = "https://upscope.io"
+  s.homepage        = "https://userview.com/docs/sdk/ios"
   s.license         = { :type => "Proprietary", :text => "See your agreement with Upscope for details." }
   s.author          = { "Upscope" => "devops@upscope.com" }
 
