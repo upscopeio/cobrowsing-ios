@@ -13,7 +13,7 @@
 Add the following to your `Package.swift`:
 ```swift
 dependencies: [
-    .package(url: "https://github.com/upscopeio/cobrowsing-ios.git", from: "2026.12.0"),
+    .package(url: "https://github.com/upscopeio/cobrowsing-ios.git", from: "2026.12.1"),
 ]
 ```
 
@@ -21,9 +21,9 @@ Or in Xcode: File > Add Package Dependencies > enter `https://github.com/upscope
 
 ### CocoaPods
 
-Add to your `Podfile`:
+CocoaPods Trunk is read-only, so point your `Podfile` at the release's podspec:
 ```ruby
-pod 'UpscopeSDK', '~> 2026.12.0'
+pod 'UpscopeSDK', :podspec => 'https://raw.githubusercontent.com/upscopeio/cobrowsing-ios/v2026.12.1/UpscopeSDK.podspec'
 ```
 
 Then run `pod install`.
@@ -48,7 +48,7 @@ extension target.
 CocoaPods:
 ```ruby
 target 'MyBroadcastExtension' do
-  pod 'UpscopeSDK/BroadcastExtension', '~> 2026.12.0'
+  pod 'UpscopeSDK/BroadcastExtension', :podspec => 'https://raw.githubusercontent.com/upscopeio/cobrowsing-ios/v2026.12.1/UpscopeSDK.podspec'
 end
 ```
 
